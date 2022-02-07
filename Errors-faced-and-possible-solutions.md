@@ -12,18 +12,17 @@ Solution:- Install MySQL-python with python2.x and python-pip.
 
 2. Install python-pip
 
-- name: Install python-pip
-  become: true
-  shell: | 
-    apt install python-pip -y
+       - name: Install python-pip
+         become: true
+         shell: | 
+           apt install python-pip -y
 
 3. Install MySQL-python through pip
 
-- name: Install the MySQL-python through pip
-  become: true
-  pip:
-    name: "{{ item }}"
-    state: forcereinstall
-  with_items:
-#     - pip
-    - MySQL-python
+       - name: Install the MySQL-python through pip
+         become: true
+         pip:
+           name: "{{ item }}"
+           state: forcereinstall
+         with_items:
+           - MySQL-python
