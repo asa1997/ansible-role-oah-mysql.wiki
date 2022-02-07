@@ -36,3 +36,4 @@ Solution >> Make sure all the below packages are installed.
   - build-essential
   - python-dev
   - libmysqlclient-dev
+
