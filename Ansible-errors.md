@@ -15,6 +15,20 @@
 
    - update your repos:
 
+           $ sudo apt update
+
+   - Install ansible
+
+           $ sudo apt install ansible
+
+- If you are still facing some errors, make sure the collection is present 
+
+           $ ansible-galaxy collection list
+
+- If it is not present use the below command to install it
+
+           $ ansible-galaxy collection install <collection_name>
+
  
 
      
