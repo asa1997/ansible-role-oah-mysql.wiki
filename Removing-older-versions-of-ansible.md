@@ -1,0 +1,1 @@
+Please note that you need to remove older version using `sudo apt remove ansible && sudo apt --purge autoremove` command supplied by the official Ubuntu repo.
